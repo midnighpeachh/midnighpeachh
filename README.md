@@ -1,9 +1,5 @@
 ## Hi there 👋
 
-<!--
-**midnighpeachh/midnighpeachh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
 
 - 🔭 I’m currently working on kpop song landing page 
 - 🌱 I’m currently learning  Java script 
@@ -19,4 +15,4 @@ never really complete coding projects
 Hates Debuging 
 Kpop and kdrama fan 
 Learning mulitiple languages 
--->
+
